@@ -169,3 +169,10 @@ cython_debug/
 _.aifs
 software/output_audio.wav
 .DS_Store
+
+# Google History Retriever - Sensitive files
+credentials.json
+token.pickle
+*_history.json
+*_history.csv
+chrome_history_temp.db
